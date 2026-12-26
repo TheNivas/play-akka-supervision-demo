@@ -7,10 +7,11 @@ object WorkerActor:
 
   enum Command:
     case Calculate(a: Int, b: Int)
+    case Crash
 
   enum Response:
     case Calculated(result: Int)
-    case CalculationFailed(reason: String)
+    case Failed(reason: String)
 
 
 class WorkerActor extends Actor with ActorLogging:
@@ -28,7 +29,10 @@ class WorkerActor extends Actor with ActorLogging:
   override def receive: Receive =
 
     case Calculate(_, 0) =>
-      sender() ! CalculationFailed("Division by zero")
+      sender() ! Failed("Division by zero")
 
     case Calculate(a, b) =>
       sender() ! Calculated(a / b)
+
+    case Crash =>
+      throw new IllegalStateException("Simulated worker failure")
