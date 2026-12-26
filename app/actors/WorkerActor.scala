@@ -1,31 +1,34 @@
 package actors
-import org.apache.pekko.actor.{Actor, ActorLogging, Props}
-object WorkerActor {
+
+import org.apache.pekko.actor.*
+
+object WorkerActor:
   def props: Props = Props[WorkerActor]()
 
-  case class Calculate(a: Int, b: Int)
+  enum Command:
+    case Calculate(a: Int, b: Int)
 
-  sealed trait Response
-  case class Calculated(result: Int) extends Response
-  case class CalculationFailed(reason: String) extends Response
-}
-class WorkerActor extends Actor with ActorLogging {
-  import WorkerActor._
-  override def preStart(): Unit = log.info("Worker started")
+  enum Response:
+    case Calculated(result: Int)
+    case CalculationFailed(reason: String)
 
-  override def postStop(): Unit = log.info("Worker stopped")
 
-  override def preRestart(reason: Throwable, message: Option[Any]): Unit = {
+class WorkerActor extends Actor with ActorLogging:
+  import WorkerActor.Command.*
+  import WorkerActor.Response.*
+
+  override def preStart(): Unit = log.info("Worker actor started")
+
+  override def postStop(): Unit = log.info("Worker actor stopped")
+
+  override def preRestart(reason: Throwable, message: Option[Any]): Unit =
     log.warning(s"Restarting worker: ${reason.getMessage}")
     super.preRestart(reason, message)
-  }
 
-  override def receive: Receive = {
+  override def receive: Receive =
 
-  case Calculate(_, 0) =>
-    sender() ! CalculationFailed("Division by zero")
+    case Calculate(_, 0) =>
+      sender() ! CalculationFailed("Division by zero")
 
-  case Calculate(a, b) =>
-    sender() ! Calculated(a / b)
-  }
-}
+    case Calculate(a, b) =>
+      sender() ! Calculated(a / b)
