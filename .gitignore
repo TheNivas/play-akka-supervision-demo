@@ -1,0 +1,14 @@
+# sbt / Mill build outputs
+target/
+out/
+
+# Metals (Scala Language Server) & Bloop
+.metals/
+.bloop/
+.scala-build/
+
+# VS Code (optional, if you don't share workspace settings)
+.vscode/
+
+
+
