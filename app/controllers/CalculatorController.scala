@@ -1,11 +1,9 @@
 package controllers
 
 import javax.inject.*
-
 import org.apache.pekko.actor.ActorRef
-import org.apache.pekko.pattern.{ask, AskTimeoutException}
+import org.apache.pekko.pattern.{AskTimeoutException, ask}
 import org.apache.pekko.util.Timeout
-
 import play.api.mvc.*
 import play.api.libs.json.Json
 
@@ -34,7 +32,7 @@ class CalculatorController @Inject()(
           case Calculated(result) =>
             Ok(Json.obj("result" -> result))
 
-          case CalculationFailed(reason) =>
+          case Failed(reason) =>
             BadRequest(Json.obj("error" -> reason))
         }
         .recover {
