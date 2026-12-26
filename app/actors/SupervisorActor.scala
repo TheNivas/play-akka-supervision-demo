@@ -1,28 +1,35 @@
 package actors
 
-import org.apache.pekko.actor.*
-import org.apache.pekko.actor.SupervisorStrategy.*
+import org.apache.pekko.actor.typed.*
+import org.apache.pekko.actor.typed.scaladsl.Behaviors
 
 import scala.concurrent.duration.*
 
-class SupervisorActor extends Actor with ActorLogging:
+object SupervisorActor:
 
-  import WorkerActor.Command
+  def apply(): Behavior[WorkerActor.Command] =
+    Behaviors.setup { context =>
 
-  private val worker = context.actorOf(WorkerActor.props, "worker")
+      val supervisedBehavior =
+        Behaviors
+          .supervise(WorkerActor())
+          .onFailure[ArithmeticException](
+            SupervisorStrategy.restart
+              .withLimit(3, 1.minute)
+          )
 
-  override val supervisorStrategy: SupervisorStrategy =
-    OneForOneStrategy(
-      maxNrOfRetries = 3,
-      withinTimeRange = 1.minute
-    ) {
-      case _: ArithmeticException      => Restart
-      case _: IllegalArgumentException => Resume
-      case _: NullPointerException     => Restart
-      case _: Exception                => Escalate
+      val worker: ActorRef[WorkerActor.Command] =
+        context.spawn(
+          supervisedBehavior,
+          "worker"
+        )
+
+      context.log.info("Supervisor actor started")
+
+      Behaviors.receiveMessage { command =>
+
+        worker ! command
+
+        Behaviors.same
+      }
     }
-
-  override def receive: Receive =
-    case command: Command =>
-      worker.forward(command)
-

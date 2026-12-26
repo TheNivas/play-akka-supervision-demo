@@ -1,38 +1,44 @@
 package actors
 
-import org.apache.pekko.actor.*
+import org.apache.pekko.actor.typed.*
+import org.apache.pekko.actor.typed.scaladsl.Behaviors
 
 object WorkerActor:
-  def props: Props = Props[WorkerActor]()
 
   enum Command:
-    case Calculate(a: Int, b: Int)
+    case Calculate(a: Int, b: Int, replyTo: ActorRef[Response])
     case Crash
 
   enum Response:
     case Calculated(result: Int)
     case Failed(reason: String)
 
+  def apply(): Behavior[Command] =
+    Behaviors.setup { context =>
+      context.log.info("Worker actor started")
 
-class WorkerActor extends Actor with ActorLogging:
-  import WorkerActor.Command.*
-  import WorkerActor.Response.*
+      Behaviors.receiveMessage[Command] {
 
-  override def preStart(): Unit = log.info("Worker actor started")
+          case Command.Calculate(_, 0, replyTo) =>
+            replyTo ! Response.Failed("Division by zero")
+            Behaviors.same
 
-  override def postStop(): Unit = log.info("Worker actor stopped")
+          case Command.Calculate(a, b, replyTo) =>
+            context.log.info(s"Processing $a / $b")
+            replyTo ! Response.Calculated(a / b)
+            Behaviors.same
 
-  override def preRestart(reason: Throwable, message: Option[Any]): Unit =
-    log.warning(s"Restarting worker: ${reason.getMessage}")
-    super.preRestart(reason, message)
+          case Command.Crash =>
+            throw new ArithmeticException("Simulated worker failure")
+        }
+        .receiveSignal {
 
-  override def receive: Receive =
+          case (_, PreRestart) =>
+            context.log.warn("Worker restarting")
+            Behaviors.same
 
-    case Calculate(_, 0) =>
-      sender() ! Failed("Division by zero")
-
-    case Calculate(a, b) =>
-      sender() ! Calculated(a / b)
-
-    case Crash =>
-      throw new IllegalStateException("Simulated worker failure")
+          case (_, PostStop) =>
+            context.log.info("Worker stopped")
+            Behaviors.same
+        }
+    }
