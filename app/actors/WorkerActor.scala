@@ -1,5 +1,5 @@
 package actors
-import akka.actor.{Actor, ActorLogging, Props}
+import org.apache.pekko.actor.{Actor, ActorLogging, Props}
 object WorkerActor {
   def props: Props = Props[WorkerActor]()
 

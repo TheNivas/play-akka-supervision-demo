@@ -1,9 +1,9 @@
 package controllers
 import javax.inject._
 import actors.WorkerActor._
-import akka.actor.ActorRef
-import akka.pattern.{ask, AskTimeoutException}
-import akka.util.Timeout
+import org.apache.pekko.actor.ActorRef
+import org.apache.pekko.pattern.{ask, AskTimeoutException}
+import org.apache.pekko.util.Timeout
 import play.api.mvc._
 import play.api.libs.json.Json
 import scala.concurrent.ExecutionContext
