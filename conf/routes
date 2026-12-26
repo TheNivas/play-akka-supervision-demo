@@ -1,0 +1,1 @@
+GET /calculate/:a/:b controllers.CalculatorController.calculate(a: Int, b: Int)

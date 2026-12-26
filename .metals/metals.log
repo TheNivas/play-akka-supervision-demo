@@ -1,0 +1,156 @@
+2026.12.26 16:19:54 INFO  Started: Metals version 1.6.9 in folders '/Users/nivas/Downloads/play-akka-supervision' for client Visual Studio Code 1.151.1.[0m
+2026.12.26 16:19:54 INFO  Memory monitor started[0m
+Dec 26, 2026 4:19:54 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 26, 2026 4:19:55 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.26 16:19:55 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+Dec 26, 2026 4:19:56 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 26, 2026 4:19:56 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.26 16:20:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 26, 2026 4:20:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.12.26 16:20:01 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:01 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:01 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:27 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:27 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:57 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:57 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:20:57 WARN  Could not find semantic tokens for: file:///Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt[0m
+2026.12.26 16:20:57 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/build.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/build.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/build.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:07 WARN  no build target for: /Users/nivas/Downloads/play-akka-supervision/app/Module.scala[0m
+2026.12.26 16:21:07 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:11 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:11 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:15 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:15 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:15 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:15 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:19 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:19 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/build.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:26 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:28 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:28 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:29 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:29 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:29 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:39 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:40 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:43 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:43 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:43 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:44 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:44 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:56 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:56 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:58 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:58 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:59 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:59 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:21:59 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:00 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:02 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:03 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:05 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:05 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:04 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:05 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:10 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:10 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:12 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:14 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:14 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:14 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:16 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:17 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:17 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:17 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:17 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:19 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:19 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:19 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/controllers/CalculatorController.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:29 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:30 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:30 WARN  Could not find semantic tokens for: file:///Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt[0m
+2026.12.26 16:22:29 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:32 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:32 WARN  no build target for: /Users/nivas/Downloads/play-akka-supervision/app/Module.scala[0m
+2026.12.26 16:22:32 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:32 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:32 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:33 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:34 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:35 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:37 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:38 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:41 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:22:41 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:05 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:06 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/app/Module.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.26 16:23:09 INFO  no build target found for /Users/nivas/Downloads/play-akka-supervision/project/plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8[0m
