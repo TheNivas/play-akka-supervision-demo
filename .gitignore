@@ -10,5 +10,7 @@ out/
 # VS Code (optional, if you don't share workspace settings)
 .vscode/
 
+.bsp/
+.idea/
 
 
